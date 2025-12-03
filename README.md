@@ -17,6 +17,7 @@ roms-assignment/
   README.md
 
 Quickstart
+
 1. Install dependencies
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
