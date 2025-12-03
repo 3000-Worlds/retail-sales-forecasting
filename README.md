@@ -1,5 +1,3 @@
-How si this for the Readme?
-
 Next-day retail sales forecasting baseline, RMSLE evaluation, and a FastAPI prediction service.
 
 This project implements Step 1 and Step 2 of the technical assignment using the provided dataset (date, store_nbr, family, sales, onpromotion).
@@ -19,6 +17,7 @@ roms-assignment/
   README.md
 
 Quickstart
+
 1. Install dependencies
 python -m venv .venv
 source .venv/bin/activate      # Windows: .venv\Scripts\activate
